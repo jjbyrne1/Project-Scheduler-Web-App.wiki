@@ -65,7 +65,9 @@ ALLOWED_HOSTS='["localhost", "testserver"]'
 DB_ENGINE=django.db.backends.postgresql
 
 DB_NAME=<DATABASE_NAME> `saved from step 5`
+
 DB_USER=<USERNAME> `saved from step 5`
+
 DB_PASSWORD=<PASSWORD> `saved from step 5`
 
 DB_HOST=127.0.0.1
