@@ -1,19 +1,15 @@
 1. Install python on your machine
-
     1.  We are using Python version 3.7.3
     2. https://www.python.org/downloads/release/python-373/
 
 2. Install python-venv on your machine
-
     1. https://docs.python.org/3/library/venv.html
 
 3. Create a virtual environment using python-venv
-
     1. The command should look something like `python -m venv venv`
     2. `venv` is the virtual environment package
 
 4. Activate the virtual environment
-
     1. Start a git bash session by using the command `bash`
     2. Run the command `source` with script `activate` which lives in the virtual environment
         1. On Windows it will be at `source <PATH_TO_VENV>/venv/Scripts/activate`
@@ -21,7 +17,6 @@
     3. Now `(venv)` should appear above the prompt
 
 5. Download and install Postgres
-
     1. https://www.postgresql.org/download/
     2. Use the default settings and no additional dependencies.
     3. Make sure to write down the following information you define during the installation process
@@ -31,7 +26,6 @@
         4. Port number
 
 6. Install the python dependencies
-
     1. YOU MUST ACTIVATE THE VIRTUAL ENVIRONMENT BEFORE STARTING THIS STEP
     2. Install rcssmin (we've had issues installing this with the rest in requirements, just do it manually)
         1. `pip install rcssmin==1.0.6 //--install-option="--without-c-excentions"`
@@ -39,7 +33,6 @@
         1. `pip3 install -r requirements.txt`
 
 7. Create an env folder inside the 'student-portal-app/student-portal-django' directory
-
     1. This is where we will store environment variables/secrets
     2. This folder will not be pushed to the git repo
     3. Example: `~/Project-Scheduler-Web-App/venv`
@@ -51,10 +44,8 @@
     1. Go to https://www.miniwebtool.com/django-secret-key-generator` and keep track of it for the next step
 
 10. Put inside of this file the following:
-
-
 ***
-SERVER_NAME=local
+`SERVER_NAME=local
 SECRET_KEY=<DJANGO_SECRET_KEY> `the secret you created in step 11`
 
 BASE_GIT_DIR=<PATH_TO_REPO> `the filepath to where the repo is stored EX: ~/flowcharts/student-portal-app`
@@ -66,6 +57,6 @@ DB_NAME=<DATABASE_NAME> `saved from step 5`
 DB_USER=<USERNAME> `saved from step 5` 
 DB_PASSWORD=<PASSWORD> `saved from step 5` 
 DB_HOST=127.0.0.1 
-DB_PORT=<PORT> `saved from step 5`
+DB_PORT=<PORT> `saved from step 5``
 
 ***
