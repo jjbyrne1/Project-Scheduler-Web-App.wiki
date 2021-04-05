@@ -60,18 +60,12 @@ SECRET_KEY=<DJANGO_SECRET_KEY> `the secret you created in step 11`
 BASE_GIT_DIR=<PATH_TO_REPO> `the filepath to where the repo is stored EX: ~/flowcharts/student-portal-app`
 
 DEBUG=True
-ALLOWED_HOSTS='["localhost", "testserver"]'
-
-DB_ENGINE=django.db.backends.postgresql
-
-DB_NAME=<DATABASE_NAME> `saved from step 5`
-
-DB_USER=<USERNAME> `saved from step 5`
-
-DB_PASSWORD=<PASSWORD> `saved from step 5`
-
-DB_HOST=127.0.0.1
-
+ALLOWED_HOSTS='["localhost", "testserver"]' 
+DB_ENGINE=django.db.backends.postgresql 
+DB_NAME=<DATABASE_NAME> `saved from step 5` 
+DB_USER=<USERNAME> `saved from step 5` 
+DB_PASSWORD=<PASSWORD> `saved from step 5` 
+DB_HOST=127.0.0.1 
 DB_PORT=<PORT> `saved from step 5`
 
 ***
