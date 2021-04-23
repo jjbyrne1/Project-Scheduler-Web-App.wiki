@@ -28,11 +28,10 @@
 6. Install the python dependencies
     1. YOU MUST ACTIVATE THE VIRTUAL ENVIRONMENT BEFORE STARTING THIS STEP
     2. Install rcssmin (we've had issues installing this with the rest in requirements, just do it manually)
-        1. `pip install rcssmin==1.0.6 //--install-option="--without-c-excentions"`
+        1. `pip install rcssmin==1.0.6 //--install-option="--without-c-extentions"`
     3. Install the rest of the dependencies in requirements.txt
         1. `pip3 install -r requirements.txt`
-    4. pip install django-import-export
-    5. pip install python-dotenv
+    4. pip install python-dotenv
 
 7. Create an env folder inside the 'student-portal-app/student-portal-django' directory
     1. This is where we will store environment variables/secrets
