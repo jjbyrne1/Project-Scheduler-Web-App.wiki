@@ -31,7 +31,7 @@
         1. `pip install rcssmin==1.0.6 //--install-option="--without-c-extentions"`
     3. Install the rest of the dependencies in requirements.txt
         1. `pip3 install -r requirements.txt`
-    4. pip install python-dotenv
+    4. `pip install python-dotenv`
 
 7. Create an env folder inside the 'student-portal-app/student-portal-django' directory
     1. This is where we will store environment variables/secrets
@@ -46,7 +46,7 @@
 
 10. Put inside of this file the following:
 ***
-SERVER_NAME=local
+`SERVER_NAME=local
 
 SECRET_KEY=<DJANGO_SECRET_KEY> `the secret you created in step 11`
 
@@ -65,6 +65,6 @@ DB_PASSWORD=<PASSWORD> `saved from step 5`
 
 DB_HOST=127.0.0.1
 
-DB_PORT=<PORT> `saved from step 5`
+DB_PORT=<PORT> `saved from step 5` `
 
 ***
