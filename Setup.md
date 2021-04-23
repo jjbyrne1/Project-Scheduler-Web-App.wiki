@@ -43,7 +43,7 @@
 
 
 9. Generate a Django secret key
-    1. Go to https://miniwebtool.com/django-secret-key-generator/` and keep track of it for the next step
+    1. Go to https://miniwebtool.com/django-secret-key-generator and keep track of it for the next step
 
 10. Put inside of this file the following:
 ***
