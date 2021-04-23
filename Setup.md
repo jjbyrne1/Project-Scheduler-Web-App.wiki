@@ -31,6 +31,7 @@
         1. `pip install rcssmin==1.0.6 //--install-option="--without-c-excentions"`
     3. Install the rest of the dependencies in requirements.txt
         1. `pip3 install -r requirements.txt`
+    4. pip install django-import-export
 
 7. Create an env folder inside the 'student-portal-app/student-portal-django' directory
     1. This is where we will store environment variables/secrets
