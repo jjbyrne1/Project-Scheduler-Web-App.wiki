@@ -48,6 +48,7 @@
 10. Put inside of this file the following:
 ***
 SERVER_NAME=local
+
 SECRET_KEY=<DJANGO_SECRET_KEY> `the secret you created in step 11`
 
 BASE_GIT_DIR=<PATH_TO_REPO> `the filepath to where the repo is stored EX: ~/flowcharts/student-portal-app`
