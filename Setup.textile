@@ -18,15 +18,20 @@
 # Change Directory (CD) into ../Project-Scheduler-Web-App/pswa_django
 # Once in pswa_django directory, run <code> pip install virtualenv </code>
 # Create a virtual environment by running <code> virtualenv -p python venv </code>
+# <code>venv</code> is the virtual environment package
 
 
-4. Activate the virtual environment
-    1. Start a git bash session by using the command `bash`
-    2. Run the command `source` with script `activate` which lives in the virtual environment
-        1. On Windows it will be at `source <PATH_TO_VENV>/venv/Scripts/activate`
-        2.On Linux(MAC?) it will be at `source <PATH_TO_VENV>/venv/bin/activate`
-    3. Now `(venv)` should appear above the prompt
+6. Activate the virtual environment
+# Navigate to where you installed the venv in the command line on your device or
+the terminal in PyCharm
+# To activate venv on Windows run: <code> <NAME_OF_VENV>/Scriptis/activate.bat </code>
+# To activate venv on Unix or MacOS, run: <code> source <NAME_OF_VENV>/bin/activate </code>
+# You will know it has activated if it looks like <code> (venv) <PATH_TO_VENV> </code>
+# Help article about "Virtual Environments and Packages":https://docs.python.org/3/tutorial/venv.html
 
+7. Install python dependencies
+# YOU MUST ACTIVATE THE VIRTUAL ENVIRONMENT BEFORE STARTING THIS STEP
+# 
 5. Download and install Postgres
     1. https://www.postgresql.org/download/
     2. Use the default settings and no additional dependencies.
