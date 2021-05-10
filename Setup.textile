@@ -7,7 +7,8 @@
 # This is the IDE that you will use to run the program.
 # "PyCharm":https://www.jetbrains.com/pycharm/
 
-3. Clone repository in the IDE by running 'git clone https://github.com/jjbyrne1/Project-Scheduler-Web-App.git'
+3. Clone this repository in PyCharm
+# "Cloning a Repository":https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository
 
 4. Creating and activating a virtual environment
     1. Change Directory (CD) into ../Project-Scheduler-Web-App/pswa_django
