@@ -1,4 +1,7 @@
 Welcome to the Project-Scheduler-Web-App wiki!
 
+This project was created by Jason Byrne for his final project in the Spring of 2021.
+
+
 * "Project Setup":https://github.com/jjbyrne1/Project-Scheduler-Web-App/wiki/Setup
 * "Running the Webserver":https://github.com/jjbyrne1/Project-Scheduler-Web-App/wiki/Running-the-Webserver
