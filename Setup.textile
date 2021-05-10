@@ -33,14 +33,15 @@ the terminal in PyCharm
 # YOU MUST ACTIVATE THE VIRTUAL ENVIRONMENT BEFORE STARTING THIS STEP
 # Install rcssmin: <code>pip install rcssmin==1.0.6</code>
 
-5. Download and install Postgres
-    1. https://www.postgresql.org/download/
-    2. Use the default settings and no additional dependencies.
-    3. Make sure to write down the following information you define during the installation process
+8. Download and install Postgres
+# "Postgres":https://www.postgresql.org/download/
+# Use the default settings and no additional dependencies.
+# Make sure to write down the following information you define during the installation process
         1. Database name
         2. Username
         3. Password
         4. Port number
+# https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-django-application-on-ubuntu-14-04
 
 6. Install the python dependencies
     1. YOU MUST ACTIVATE THE VIRTUAL ENVIRONMENT BEFORE STARTING THIS STEP
