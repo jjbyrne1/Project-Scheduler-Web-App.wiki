@@ -54,25 +54,23 @@ the terminal in PyCharm
 
 12. Put inside of the <code>.env-pswa</code> file the following:
 # When you replace the information below within the folder, make sure to delete everything within and including the square brackets, along with the comment after it
-bq. SERVER_NAME=local
 
-bq. SECRET_KEY=<DJANGO_SECRET_KEY> `the secret you created in step 11`
+***
 
-bq. BASE_GIT_DIR=<PATH_TO_REPO> `the filepath to where the repo is stored EX: ~/flowcharts/student-portal-app`
-bq. STATIC_ROOT=<PATH_TO_STATIC_ROOT_FOLDER>
+SERVER_NAME=local
+SECRET_KEY=<DJANGO_SECRET_KEY> `the secret you created in step 11`
 
-bq. DEBUG=True
+BASE_GIT_DIR=<PATH_TO_REPO> `the filepath to where the repo is stored EX: ~/flowcharts/student-portal-app`
 
-bq. DB_ENGINE=django.db.backends.postgresql_psycopg2
+DEBUG=True
+ALLOWED_HOSTS='["localhost", "testserver"]'
 
-bq. DB_NAME=<DATABASE_NAME> `saved from step 5`
+DB_ENGINE=django.db.backends.postgresql
+DB_NAME=<DATABASE_NAME> `saved from step 5`
+DB_USER=<USERNAME> `saved from step 5`
+DB_PASSWORD=<PASSWORD> `saved from step 5`
+DB_HOST=127.0.0.1
+DB_PORT=<PORT> `saved from step 5`
+STATIC_ROOT=<location where you want this file to be stored outside of the projects folder>
 
-bq. DB_USER=<USERNAME> `saved from step 5`
-
-bq. DB_PASSWORD=<PASSWORD> `saved from step 5`
-
-bq. DB_HOST=127.0.0.1
-
-bq. DB_PORT=<PORT> `saved from step 5` `
-
-<
+***
