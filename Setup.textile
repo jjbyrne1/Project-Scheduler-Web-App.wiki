@@ -20,7 +20,6 @@
 # Create a virtual environment by running <code> virtualenv -p python venv </code>
 # <code>venv</code> is the virtual environment package
 
-
 6. Activate the virtual environment
 # Navigate to where you installed the venv in the command line on your device or
 the terminal in PyCharm
@@ -43,46 +42,37 @@ the terminal in PyCharm
         4. Port number
 # "More Information about Postgres":https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-django-application-on-ubuntu-14-04
 
-6. Install the python dependencies
-    1. YOU MUST ACTIVATE THE VIRTUAL ENVIRONMENT BEFORE STARTING THIS STEP
-    2. Install rcssmin (we've had issues installing this with the rest in requirements, just do it manually)
-        1. `pip install rcssmin==1.0.6 //--install-option="--without-c-extentions"`
-    3. Install the rest of the dependencies in requirements.txt
-        1. `pip3 install -r requirements.txt`
-    4. `pip install python-dotenv`
+9. Create an <code>env</code> folder inside the <code>Project-Scheduler-Web-App/pswa_django</code> directory
+# This is where we will store environment variables/secrets
+# This folder will not be pushed to the git repo
+# Example: ~/Project-Scheduler-Web-App/pswa_django/env
 
-7. Create an env folder inside the 'student-portal-app/student-portal-django' directory
-    1. This is where we will store environment variables/secrets
-    2. This folder will not be pushed to the git repo
-    3. Example: `~/Project-Scheduler-Web-App/venv`
+10. Inside of the new <code>Project-Scheduler-Web-App/pswa_django/env</code> folder create a file named <code>.env-pswa</code>
 
-8. Inside of the new `student-portal-django/env` folder create a file named `.env-studentportal`
+11. Create a Django Secret Key that will be used within the folder you just created
+# "Generate Key":https://miniwebtool.com/django-secret-key-generator/
 
+12. Put inside of the <code>.env-pswa</code> file the following:
+# When you replace the information below within the folder, make sure to delete everything within and including the square brackets, along with the comment after it
+bq. SERVER_NAME=local
 
-9. Generate a Django secret key
-    1. Go to https://miniwebtool.com/django-secret-key-generator and keep track of it for the next step
+bq. SECRET_KEY=<DJANGO_SECRET_KEY> `the secret you created in step 11`
 
-10. Put inside of this file the following:
-***
-`SERVER_NAME=local
+bq. BASE_GIT_DIR=<PATH_TO_REPO> `the filepath to where the repo is stored EX: ~/flowcharts/student-portal-app`
+bq. STATIC_ROOT=<PATH_TO_STATIC_ROOT_FOLDER>
 
-SECRET_KEY=<DJANGO_SECRET_KEY> `the secret you created in step 11`
+bq. DEBUG=True
 
-BASE_GIT_DIR=<PATH_TO_REPO> `the filepath to where the repo is stored EX: ~/flowcharts/student-portal-app`
-STATIC_ROOT=<PATH_TO_STATIC_ROOT_FOLDER>
+bq. DB_ENGINE=django.db.backends.postgresql_psycopg2
 
-DEBUG=True
+bq. DB_NAME=<DATABASE_NAME> `saved from step 5`
 
-DB_ENGINE=django.db.backends.postgresql_psycopg2
+bq. DB_USER=<USERNAME> `saved from step 5`
 
-DB_NAME=<DATABASE_NAME> `saved from step 5`
+bq. DB_PASSWORD=<PASSWORD> `saved from step 5`
 
-DB_USER=<USERNAME> `saved from step 5`
+bq. DB_HOST=127.0.0.1
 
-DB_PASSWORD=<PASSWORD> `saved from step 5`
+bq. DB_PORT=<PORT> `saved from step 5` `
 
-DB_HOST=127.0.0.1
-
-DB_PORT=<PORT> `saved from step 5` `
-
-***
+<
