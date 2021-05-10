@@ -2,12 +2,15 @@
     1.  We are using Python version 3.7.3
     2. https://www.python.org/downloads/release/python-373/
 
-2. Install python-venv on your machine
-    1. https://docs.python.org/3/library/venv.html
+2. Install a Python IDE: I used PYCharm
 
-3. Create a virtual environment using python-venv
-    1. The command should look something like `python -m venv venv`
-    2. `venv` is the virtual environment package
+3. Clone repository in the IDE by running 'git clone https://github.com/jjbyrne1/Project-Scheduler-Web-App.git'
+
+4. Creating and activating a virtual environment
+    1. Change Directory (CD) into ../Project-Scheduler-Web-App/pswa_django
+    2. Once in pswa_django directory, run 'pip install virtualenv'
+    1. Create a virtual environment by running 'virtualenv -p python venv'
+
 
 4. Activate the virtual environment
     1. Start a git bash session by using the command `bash`
