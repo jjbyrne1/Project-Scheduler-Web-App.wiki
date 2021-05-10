@@ -54,23 +54,23 @@ the terminal in PyCharm
 
 12. Put inside of the <code>.env-pswa</code> file the following:
 # When you replace the information below within the folder, make sure to delete everything within and including the square brackets, along with the comment after it
+# for example "SECRET_KEY=<DJANGO_SECRET_KEY> the secret key you created in step 11 turns into "SECRET_KEY=abcdefg1234"
 
 ***
 
 SERVER_NAME=local
-SECRET_KEY=<DJANGO_SECRET_KEY> `the secret you created in step 11`
+SECRET_KEY=|DJANGO_SECRET_KEY| `the secret you created in step 11`
 
-BASE_GIT_DIR=<PATH_TO_REPO> `the filepath to where the repo is stored EX: ~/flowcharts/student-portal-app`
+STATIC_ROOT=|location where you want this file to be stored outside of the projects folder|
 
 DEBUG=True
 ALLOWED_HOSTS='["localhost", "testserver"]'
 
 DB_ENGINE=django.db.backends.postgresql
-DB_NAME=<DATABASE_NAME> `saved from step 5`
-DB_USER=<USERNAME> `saved from step 5`
-DB_PASSWORD=<PASSWORD> `saved from step 5`
+DB_NAME=|DATABASE_NAME>| `saved from step 5`
+DB_USER=|USERNAME| `saved from step 5`
+DB_PASSWORD=|PASSWORD| `saved from step 5`
 DB_HOST=127.0.0.1
-DB_PORT=<PORT> `saved from step 5`
-STATIC_ROOT=<location where you want this file to be stored outside of the projects folder>
+DB_PORT=|PORT| |saved from step 5|
 
 ***
