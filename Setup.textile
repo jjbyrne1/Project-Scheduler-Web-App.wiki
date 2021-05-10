@@ -10,7 +10,7 @@
 # "Cloning a Repository":https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository
 
 4. Install pip on your machine
-# First, check if you already have pip installed by running <pre><code>python -m pip --version</code></pre>
+# First, check if you already have pip installed by running <code>python -m pip --version</code>
 # After running the above command you should see something like this if it is installed 'pip X.Y.Z from .../site-packages/pip (python X.Y)'
 # If you do not see that output, you need to install "pip":https://pip.pypa.io/en/stable/installing/
 
