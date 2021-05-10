@@ -11,15 +11,13 @@
 
 4. Install pip on your machine
 # First, check if you already have pip installed by running <code>python -m pip --version</code>
-# After running the above command you should see something like this if it is installed <code> 'pip X.Y.Z from .../site-packages/pip (python X.Y)' </code>
+# After running the above command you should see something like this if it's installed <code> 'pip X.Y.Z from .../site-packages/pip (python X.Y)' </code>
 # If you do not see that output, you need to install "pip":https://pip.pypa.io/en/stable/installing/
 
-5. Create a virtual environment using python-venv
+5. Create a virtual environment using virtualenv
 # Change Directory (CD) into ../Project-Scheduler-Web-App/pswa_django
-4. Creating and activating a virtual environment
-    1. Change Directory (CD) into ../Project-Scheduler-Web-App/pswa_django
-    2. Once in pswa_django directory, run 'pip install virtualenv'
-    1. Create a virtual environment by running 'virtualenv -p python venv'
+# Once in pswa_django directory, run 'pip install virtualenv'
+# Create a virtual environment by running 'virtualenv -p python venv'
 
 
 4. Activate the virtual environment
