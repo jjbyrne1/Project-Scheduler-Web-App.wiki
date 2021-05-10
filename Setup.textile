@@ -1,18 +1,21 @@
 1. Install python on your machine
-# We are using Python version 3.7.3
+# You can use Python version 3.7.3 or higher
 # "Python 3.7.3":https://www.python.org/downloads/release/python-373/
 
 2. Download and set up PyCharm
-
 # This is the IDE that you will use to run the program.
 # "PyCharm":https://www.jetbrains.com/pycharm/
 
 3. Clone this repository in PyCharm
 # "Cloning a Repository":https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository
 
-4. Install python-venv on your machine
-# "python-venv":https://docs.python.org/3/library/venv.html
+4. Install pip on your machine
+# First, check if you already have pip installed by running 'python -m pip --version'
+# After running the above command you should see something like this if it is installed 'pip X.Y.Z from .../site-packages/pip (python X.Y)'
+# If you do not see that output, you need to install "pip":https://pip.pypa.io/en/stable/installing/
 
+5. Create a virtual environment using python-venv
+# Change Directory (CD) into ../Project-Scheduler-Web-App/pswa_django
 4. Creating and activating a virtual environment
     1. Change Directory (CD) into ../Project-Scheduler-Web-App/pswa_django
     2. Once in pswa_django directory, run 'pip install virtualenv'
