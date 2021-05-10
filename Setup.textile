@@ -1,6 +1,6 @@
 1. Install python on your machine
-#     We are using Python version 3.7.3
-#     https://www.python.org/downloads/release/python-373/
+# We are using Python version 3.7.3
+# https://www.python.org/downloads/release/python-373/
 
 2. Download and set up PyCharm
 
