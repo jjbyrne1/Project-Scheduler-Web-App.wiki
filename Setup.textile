@@ -16,8 +16,8 @@
 
 5. Create a virtual environment using virtualenv
 # Change Directory (CD) into ../Project-Scheduler-Web-App/pswa_django
-# Once in pswa_django directory, run 'pip install virtualenv'
-# Create a virtual environment by running 'virtualenv -p python venv'
+# Once in pswa_django directory, run <code> pip install virtualenv </code>
+# Create a virtual environment by running <code> virtualenv -p python venv </code>
 
 
 4. Activate the virtual environment
