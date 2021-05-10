@@ -4,6 +4,9 @@
 
 2. Download and set up PyCharm
 
+# This is the IDE that you will use to run the program.
+# "PyCharm":https://www.jetbrains.com/pycharm/
+
 3. Clone repository in the IDE by running 'git clone https://github.com/jjbyrne1/Project-Scheduler-Web-App.git'
 
 4. Creating and activating a virtual environment
