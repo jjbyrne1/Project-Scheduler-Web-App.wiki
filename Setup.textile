@@ -31,6 +31,9 @@ the terminal in PyCharm
 7. Install python dependencies
 # YOU MUST ACTIVATE THE VIRTUAL ENVIRONMENT BEFORE STARTING THIS STEP
 # Install rcssmin: <code>pip install rcssmin==1.0.6</code>
+# Install django: <code>pip install django</code>
+# install django-nose: <code> pip install django_nose</code>
+# Install python-dotenv: <code>pip install python-dotenv</code>
 
 8. Download and install Postgres
 # "Postgres":https://www.postgresql.org/download/
