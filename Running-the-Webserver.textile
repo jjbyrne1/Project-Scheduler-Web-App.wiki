@@ -1,0 +1,12 @@
+1. Build the database with our models and run the server
+
+# Navigate to the student-portal-app/student-portal-django directory
+# use the command python manage.py makemigrations
+# use the command python manage.py migrate
+# use the command python manage.py createsuperuser
+- Username must match your eid
+- Email must match your email eid@ksu.edu
+- Password doesnt matter and isn't used but you must provide one
+# use the command python manage.py runserver
+
+2. The server should now be running on localhost
