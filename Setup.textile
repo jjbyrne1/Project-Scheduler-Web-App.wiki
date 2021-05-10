@@ -1,4 +1,4 @@
-# 1. Install python on your machine
+1. Install python on your machine
 #     1. We are using Python version 3.7.3
 #     2. https://www.python.org/downloads/release/python-373/
 
