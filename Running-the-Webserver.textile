@@ -6,9 +6,7 @@
 # use the command <code>python manage.py makemigrations</code>
 # use the command <code>python manage.py migrate</code>
 # use the command <code>python manage.py createsuperuser</code>
-- Username must match your eid
-- Email must match your email eid@ksu.edu
-- Password doesnt matter and isn't used but you must provide one
+- Fill in fields as prompted
 # use the command <code>python manage.py runserver</code>
 
 2. The server should now be running on localhost
