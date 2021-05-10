@@ -31,7 +31,8 @@ the terminal in PyCharm
 
 7. Install python dependencies
 # YOU MUST ACTIVATE THE VIRTUAL ENVIRONMENT BEFORE STARTING THIS STEP
-# 
+# Install rcssmin: <code>pip install rcssmin==1.0.6</code>
+
 5. Download and install Postgres
     1. https://www.postgresql.org/download/
     2. Use the default settings and no additional dependencies.
