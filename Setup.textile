@@ -31,8 +31,8 @@ the terminal in PyCharm
 7. Install python dependencies
 # YOU MUST ACTIVATE THE VIRTUAL ENVIRONMENT BEFORE STARTING THIS STEP
 # Install "rcssmin:":https://pypi.org/project/rcssmin/ <code>pip install rcssmin==1.0.6</code>
-# Install "django:"https://docs.djangoproject.com/en/3.2/topics/install/ <code>pip install django</code>
-# install "django-nose:"https://pypi.org/project/django-nose/ <code>pip install django-nose</code>
+# Install "django:":https://docs.djangoproject.com/en/3.2/topics/install/ <code>pip install django</code>
+# install "django-nose:":https://pypi.org/project/django-nose/ <code>pip install django-nose</code>
 # Install "python-dotenv:":https://pypi.org/project/python-dotenv/ <code>pip install python-dotenv</code>
 # Install "psycopg2:":https://pypi.org/project/psycopg2/ <code>pip install psycopg2</code> 
 
