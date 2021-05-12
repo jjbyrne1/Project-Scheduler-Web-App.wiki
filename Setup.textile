@@ -58,8 +58,8 @@ the terminal in PyCharm
 11. Create a Django Secret Key that will be used within the folder you just created
 # "Generate Key":https://miniwebtool.com/django-secret-key-generator/
 
-12. Create a folder to store program's static files
-# Make a new folder anywhere you like and remember its location
+12. Create a folder to store the program's static files
+# Make a new folder anywhere you like and write down its location
 
 13. Put inside of the <code>.env-pswa</code> file the following:
 # When you replace the information below within the folder, make sure to delete everything within and including the square brackets, along with the comment after it
@@ -68,18 +68,18 @@ the terminal in PyCharm
 ***
 
 SERVER_NAME=local
-SECRET_KEY=|DJANGO_SECRET_KEY| `the secret you created in step 11`
+SECRET_KEY=|DJANGO_SECRET_KEY| `the secret you generated in step 11`
 
-STATIC_ROOT=|location where you want this file to be stored outside of the projects folder|
+STATIC_ROOT=|location where you want this file to be stored outside of the projects folder| `file path created from step 12`
 
 DEBUG=True
 ALLOWED_HOSTS='["localhost", "testserver"]'
 
 DB_ENGINE=django.db.backends.postgresql
-DB_NAME=|DATABASE_NAME| `saved from step 5`
-DB_USER=|USERNAME| `saved from step 5`
-DB_PASSWORD=|PASSWORD| `saved from step 5`
+DB_NAME=|DATABASE_NAME| `saved from step 8`
+DB_USER=|USERNAME| `saved from step 8`
+DB_PASSWORD=|PASSWORD| `saved from step 8`
 DB_HOST=127.0.0.1
-DB_PORT=|PORT| |saved from step 5|
+DB_PORT=|PORT| `saved from step 8`
 
 ***
