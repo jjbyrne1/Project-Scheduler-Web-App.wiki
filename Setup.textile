@@ -58,7 +58,10 @@ the terminal in PyCharm
 11. Create a Django Secret Key that will be used within the folder you just created
 # "Generate Key":https://miniwebtool.com/django-secret-key-generator/
 
-12. Put inside of the <code>.env-pswa</code> file the following:
+12. Create a folder to store program's static files
+# Make a new folder anywhere you like and remember its location
+
+13. Put inside of the <code>.env-pswa</code> file the following:
 # When you replace the information below within the folder, make sure to delete everything within and including the square brackets, along with the comment after it
 # for example "SECRET_KEY=<DJANGO_SECRET_KEY> the secret key you created in step 11 turns into "SECRET_KEY=abcdefg1234"
 
